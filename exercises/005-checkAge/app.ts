@@ -1,6 +1,6 @@
 function checkAge(name: string, age: number): string {
-  // your code here
-    return '';
+  if(age >= 21) return 'Welcome, Adrian!';
+  else if (age < 21) return 'Go home, Adrian!'
 }
 
 export {};

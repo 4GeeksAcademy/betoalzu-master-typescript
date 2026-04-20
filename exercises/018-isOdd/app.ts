@@ -1,5 +1,5 @@
 function isOdd(num: number): boolean {
-  // your code here
+  if(num % 3 == 0) return true
   return false;
 }
 
